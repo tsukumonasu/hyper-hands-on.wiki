@@ -51,3 +51,37 @@ sudo chmod +x /usr/local/bin/docker-compose
 exit
 ```
 
+## 2. golang
+
+golangインストール
+
+```
+sudo yum install golang
+```
+
+```
+export GOPATH=/opt/gopath
+```
+
+```
+cd /opt/gopath/src
+```
+
+```
+mkdir -m 777 -p github.com/hyperledger
+cd .. fabric
+docker pull hyperledger/fabric-peer:latest
+docker pull hyperledger/fabric-membersrvc:latest
+
+cd
+git clone https://github.com/kouichiUme/hyper-hands-on.git
+docker-compose up -d
+docker ps
+
+curl http://172.17.0.3:7050/network/peers/
+
+sudo mkdir -p -m 777 $GOPATH/src/github.com/chaincode_example02/
+cd $GOPATH/src/github.com/chaincode_example02/
+
+curl --request GET https://raw.githubusercontent.com/hyperledger/fabric/master/examples/chaincode/go/chaincode_example02/chaincode_example02.go > chaincode_example02.go
+```
