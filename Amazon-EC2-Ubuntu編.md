@@ -12,18 +12,12 @@
 10. インスタンスの一覧が表示されるので、初期化中のインスタンスのNameを「hyper-handson」に変更する。
 11. 「接続」と選択する。
 12. コンソールを開き、ダウンロードしたファイルを移動する。
-
 `mkdir ~/.ssh/`
 `mv Downloads/hyper-handson.pem.txt ~/.ssh/hyper-handson.pem`
-
 13. アクセス用ファイルの権限を修正する。
-
 `chmod 400 ~/.ssh/hyper-handson.pem`
-
 14. ssh接続コマンドを入力する。
-
 `ssh -i "~/.ssh/hyper-handson.pem" ubuntu@[表示されているインスタンスのURL]`
-
 15. 「Are you sure you want to continue connecting (yes/no)? 」と接続確認が表示されたら、「yes」を入力する。
 
 以上
