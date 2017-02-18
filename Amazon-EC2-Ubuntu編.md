@@ -52,3 +52,21 @@ sudo apt-key adv \
 ### dockerリポジトリ設定
 
 `echo deb https://apt.dockerproject.org/repo ubuntu-xenial main | sudo tee /etc/apt/sources.list.d/docker.list`
+
+### パッケージ更新
+sudo apt-get update
+
+### Docker install
+
+sudo apt-get install docker-engine
+
+### docker-compose install
+sudo apt-get install docker-compose 
+
+### サービス開始
+sudo service docker start
+
+### サンプルコンテナ実行
+sudo docker run hello-world
+
+以下、梅澤さん資料40頁から実行してください。
