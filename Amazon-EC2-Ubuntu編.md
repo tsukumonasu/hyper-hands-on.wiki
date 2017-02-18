@@ -70,3 +70,17 @@ sudo service docker start
 sudo docker run hello-world
 
 以下、梅澤さん資料40頁から実行してください。
+
+### go install
+sudo apt-get install golang
+
+sudo mkdir -m 777 -p /opt/gopath/src 
+
+vi .profile  
+(GOPATH=/opt/gopath)
+
+cd /opt/gopath/src
+
+mkdir -m 777 -p github.com/hyperledger cd github.com/hyperledger/
+
+git clone https://github.com/hyperledger/fabric.git cd ..fabric
