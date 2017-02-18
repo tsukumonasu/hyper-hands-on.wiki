@@ -83,4 +83,6 @@ cd /opt/gopath/src
 
 mkdir -m 777 -p github.com/hyperledger cd github.com/hyperledger/
 
-git clone https://github.com/hyperledger/fabric.git cd ..fabric
+git clone https://github.com/hyperledger/fabric.git 
+
+cd ..fabric
