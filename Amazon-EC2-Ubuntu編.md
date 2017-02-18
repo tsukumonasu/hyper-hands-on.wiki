@@ -13,8 +13,9 @@
 11. 「接続」と選択する。
 12. コンソールを開き、ダウンロードしたファイルを移動する。
 
-`mkdir ~/.ssh/
-mv Downloads/hyper-handson.pem.txt ~/.ssh/hyper-handson.pem`
+`mkdir ~/.ssh/`
+
+`mv Downloads/hyper-handson.pem.txt ~/.ssh/hyper-handson.pem`
 
 13. アクセス用ファイルの権限を修正する。
 
