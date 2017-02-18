@@ -1,0 +1,23 @@
+# EC2準備
+
+1. AWSコンソールにログインし、EC2を選択する。
+2. 左のメニューから「インスタンス」を選択する。
+3. [インスタンスの作成] ボタンをクリックし、独自のサーバーを作成します。
+4. ステップ 1: Amazon マシンイメージ（AMI）にて「Ubuntu Server 14.04 LTS (HVM), SSD Volume Type」を選択する。
+5. ステップ 2: インスタンスタイプの選択にて「t2.micro」を選択する。
+6. ステップ 7: インスタンス作成の確認にて「SSH TCP 22」となっていることを確認する。
+7. キーペア作成画面にて「キーペア名」を「hyper-handson」と入力し、キーペアのダウンロードを選択する。
+8. インスタンスの作成を選択する。
+9. インスタンスの表示を選択する。
+10. インスタンスの一覧が表示されるので、初期化中のインスタンスのNameを「hyper-handson」に変更する。
+11. 「接続」と選択する。
+12. コンソールを開き、ダウンロードしたファイルを移動する。
+`mkdir ~/.ssh/`
+`mv Downloads/hyper-handson.pem.txt ~/.ssh/hyper-handson.pem`
+13. アクセス用ファイルの権限を修正する。
+`chmod 400 ~/.ssh/hyper-handson.pem`
+14. ssh接続コマンドを入力する。
+`ssh -i "~/.ssh/hyper-handson.pem" ubuntu@[表示されているインスタンスのURL]`
+15. 「Are you sure you want to continue connecting (yes/no)? 」と接続確認が表示されたら、「yes」を入力する。
+
+以上
