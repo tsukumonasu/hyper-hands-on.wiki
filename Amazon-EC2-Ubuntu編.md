@@ -25,7 +25,8 @@
 
 `ssh -i "~/.ssh/hyper-handson.pem" ubuntu@[表示されているインスタンスのURL]`
 
-### 「Are you sure you want to continue connecting (yes/no)? 」と接続確認が表示されたら、「yes」を入力する。
+### サーバ接続確認
+「Are you sure you want to continue connecting (yes/no)? 」と接続確認が表示されたら、「yes」を入力する。
 
 
 以上、アカウント取ったら、やっておくこととかは、下記を参照お願いいたします。
