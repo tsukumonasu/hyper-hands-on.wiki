@@ -73,7 +73,7 @@ sudo service docker start
 ### サンプルコンテナ実行
 sudo docker run hello-world
 
-以下、梅澤さん資料40頁から実行してください。
+# 以下、梅澤さん資料40頁から実行してください。
 
 ### go install
 sudo apt-get install golang
