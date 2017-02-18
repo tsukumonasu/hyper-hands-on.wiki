@@ -3,7 +3,7 @@
 1. AWSコンソールにログインし、EC2を選択する。
 2. 左のメニューから「インスタンス」を選択する。
 3. [インスタンスの作成] ボタンをクリックし、独自のサーバーを作成します。
-4. ステップ 1: Amazon マシンイメージ（AMI）にて「Ubuntu Server 14.04 LTS (HVM), SSD Volume Type」を選択する。
+4. ステップ 1: Amazon マシンイメージ（AMI）にて「Ubuntu Server 16.04 LTS (HVM), SSD Volume Type」を選択する。
 5. ステップ 2: インスタンスタイプの選択にて「t2.micro」を選択する。
 6. ステップ 7: インスタンス作成の確認にて「SSH TCP 22」となっていることを確認する。
 7. キーペア作成画面にて「キーペア名」を「hyper-handson」と入力し、キーペアのダウンロードを選択する。
@@ -51,4 +51,3 @@
 ### dockerリポジトリ設定
 
 `echo deb https://apt.dockerproject.org/repo ubuntu-xenial main | sudo tee /etc/apt/sources.list.d/docker.list`
-
