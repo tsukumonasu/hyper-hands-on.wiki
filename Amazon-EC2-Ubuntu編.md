@@ -45,9 +45,9 @@
 
 ### キー作成
 
-`sudo apt-key adv \<br>
+sudo apt-key adv \<br>
 --keyserver hkp://ha.pool.sks-keyservers.net:80 \<br>
---recv-keys 58118E89F3A912897C070ADBF76221572C52609D`
+--recv-keys 58118E89F3A912897C070ADBF76221572C52609D
 
 ### dockerリポジトリ設定
 
