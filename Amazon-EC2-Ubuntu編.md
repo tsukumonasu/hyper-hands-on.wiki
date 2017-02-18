@@ -30,24 +30,25 @@
 
 # Docker install
 
-1. パッケージ最新化
+### パッケージ最新化
 
 `sudo apt-get update`
 
-2. カーネル更新
+### カーネル更新
 
 `sudo apt-get install linux-image-extra-$(uname -r) linux-image-extra-virtual`
 
-3. 証明書インストール
+### 証明書インストール
 
 `sudo apt-get install apt-transport-https ca-certificates`
 
-4. キー作成
+### キー作成
 
 `sudo apt-key adv \`
 `--keyserver hkp://ha.pool.sks-keyservers.net:80 \`
 `--recv-keys 58118E89F3A912897C070ADBF76221572C52609D`
 
-5. dockerリポジトリ設定
+### dockerリポジトリ設定
 
 `echo deb https://apt.dockerproject.org/repo ubuntu-xenial main | sudo tee /etc/apt/sources.list.d/docker.list`
+
